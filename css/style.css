@@ -1,0 +1,33 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+  color: #333;
+}
+header nav ul {
+  display: flex;
+  list-style: none;
+  background: #3498db;
+  padding: 0;
+}
+header nav ul li {
+  margin: 0;
+}
+header nav ul li a {
+  display: block;
+  padding: 15px 20px;
+  color: white;
+  text-decoration: none;
+}
+header nav ul li a:hover {
+  background: #2ecc71;
+}
+main {
+  padding: 20px;
+}
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #3498db;
+  color: white;
+}

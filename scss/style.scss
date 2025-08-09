@@ -1,0 +1,43 @@
+$color-primario: #3498db;
+$color-secundario: #2ecc71;
+$fuente-principal: Arial, sans-serif;
+
+body {
+  margin: 0;
+  font-family: $fuente-principal;
+  background: #f9f9f9;
+  color: #333;
+}
+
+header nav ul {
+  display: flex;
+  list-style: none;
+  background: $color-primario;
+  padding: 0;
+}
+
+header nav ul li {
+  margin: 0;
+}
+
+header nav ul li a {
+  display: block;
+  padding: 15px 20px;
+  color: white;
+  text-decoration: none;
+}
+
+header nav ul li a:hover {
+  background: $color-secundario;
+}
+
+main {
+  padding: 20px;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background: $color-primario;
+  color: white;
+}
